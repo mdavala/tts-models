@@ -1,0 +1,42 @@
+
+=== concurrency=1 ===
+  pass: 1/1
+  TTFB:  p50= 129.5ms  p95= 129.5ms  p99= 129.5ms  max= 129.5ms
+  total: p50=3458.8ms  p95=3458.8ms  p99=3458.8ms  max=3458.8ms
+  bytes: min= 377600  median= 377600  max= 377600
+
+=== concurrency=5 ===
+  pass: 5/5
+  TTFB:  p50=7581.1ms  p95=14507.5ms  p99=14507.5ms  max=14507.5ms
+  total: p50=10938.3ms  p95=19199.2ms  p99=19199.2ms  max=19199.2ms
+  bytes: min= 377600  median= 384000  max= 524800
+
+=== concurrency=10 ===
+  pass: 10/10
+  TTFB:  p50=14498.5ms  p95=33706.5ms  p99=33706.5ms  max=33706.5ms
+  total: p50=17847.0ms  p95=37723.5ms  p99=37723.5ms  max=37723.5ms
+  bytes: min= 320000  median= 419200  max= 499200
+
+=== concurrency=15 ===
+  pass: 15/15
+  TTFB:  p50=27113.0ms  p95=50001.7ms  p99=54022.2ms  max=54022.2ms
+  total: p50=30831.2ms  p95=53952.4ms  p99=57670.0ms  max=57670.0ms
+  bytes: min= 339200  median= 403200  max= 473600
+
+=== concurrency=25 ===
+  pass: 25/25
+  TTFB:  p50=45355.6ms  p95=87175.3ms  p99=91004.1ms  max=91004.1ms
+  total: p50=48727.7ms  p95=90891.0ms  p99=94389.2ms  max=94389.2ms
+  bytes: min= 352000  median= 409600  max= 460800
+
+=== concurrency=50 ===
+  pass: 50/50
+  TTFB:  p50=92571.1ms  p95=181022.8ms  p99=188212.7ms  max=188212.7ms
+  total: p50=96662.3ms  p95=184400.1ms  p99=192265.5ms  max=192265.5ms
+  bytes: min= 364800  median= 403200  max= 499200
+
+=== concurrency=100 ===
+  pass: 100/100
+  TTFB:  p50=195064.0ms  p95=363385.3ms  p99=378357.5ms  max=382564.5ms
+  total: p50=199499.6ms  p95=366723.9ms  p99=382439.2ms  max=386564.4ms
+  bytes: min= 326400  median= 422400  max= 505600

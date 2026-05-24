@@ -1,0 +1,54 @@
+
+=== concurrency=1 ===
+  pass: 1/1
+  TTFB:  p50= 120.5ms  p95= 120.5ms  p99= 120.5ms  max= 120.5ms
+  total: p50=3927.9ms  p95=3927.9ms  p99=3927.9ms  max=3927.9ms
+  bytes: min= 416000  median= 416000  max= 416000
+
+=== concurrency=5 ===
+  pass: 1/5
+  fail: 4
+      4× ClientPayloadError: Response payload is not completed: <TransferEncodingError: 4
+  TTFB:  p50= 665.5ms  p95= 668.1ms  p99= 668.1ms  max= 668.1ms
+  total: p50= 930.8ms  p95=4385.2ms  p99=4385.2ms  max=4385.2ms
+  bytes: min=      0  median=   6400  max= 422400
+
+=== concurrency=10 ===
+  pass: 0/10
+  fail: 10
+     10× ClientPayloadError: Response payload is not completed: <TransferEncodingError: 4
+  TTFB:  p50= 807.3ms  p95=1237.0ms  p99=1237.0ms  max=1237.0ms
+  total: p50=1260.5ms  p95=1267.5ms  p99=1267.5ms  max=1267.5ms
+  bytes: min=      0  median=   3200  max=  12800
+
+=== concurrency=15 ===
+  pass: 0/15
+  fail: 15
+     15× ClientPayloadError: Response payload is not completed: <TransferEncodingError: 4
+  TTFB:  p50=1899.6ms  p95=1903.9ms  p99=1903.9ms  max=1903.9ms
+  total: p50=2546.7ms  p95=3130.6ms  p99=3131.7ms  max=3131.7ms
+  bytes: min=      0  median=   6400  max=  51200
+
+=== concurrency=25 ===
+  pass: 1/25
+  fail: 24
+     24× ClientPayloadError: Response payload is not completed: <TransferEncodingError: 4
+  TTFB:  p50=2683.2ms  p95=3092.0ms  p99=3440.2ms  max=3440.2ms
+  total: p50=3117.3ms  p95=3640.2ms  p99=7436.6ms  max=7436.6ms
+  bytes: min=      0  median=   6400  max= 441600
+
+=== concurrency=50 ===
+  pass: 0/50
+  fail: 50
+     50× ClientPayloadError: Response payload is not completed: <TransferEncodingError: 4
+  TTFB:  p50=5197.7ms  p95=6313.4ms  p99=6829.1ms  max=6829.1ms
+  total: p50=5721.9ms  p95=7191.0ms  p99=7487.4ms  max=7487.4ms
+  bytes: min=      0  median=   3200  max=  38400
+
+=== concurrency=100 ===
+  pass: 1/100
+  fail: 99
+     99× ClientPayloadError: Response payload is not completed: <TransferEncodingError: 4
+  TTFB:  p50=9766.0ms  p95=11289.4ms  p99=11799.3ms  max=11799.3ms
+  total: p50=10391.0ms  p95=11739.4ms  p99=12002.1ms  max=16201.4ms
+  bytes: min=      0  median=   3200  max= 486400

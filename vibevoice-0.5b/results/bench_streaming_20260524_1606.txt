@@ -1,0 +1,46 @@
+
+=== concurrency=1 ===
+  pass: 1/1
+  TTFB:  p50= 124.5ms  p95= 124.5ms  p99= 124.5ms  max= 124.5ms
+  total: p50=4135.2ms  p95=4135.2ms  p99=4135.2ms  max=4135.2ms
+  bytes: min= 428800  median= 428800  max= 428800
+
+=== concurrency=5 ===
+  pass: 5/5
+  TTFB:  p50=7275.4ms  p95=14154.3ms  p99=14154.3ms  max=14154.3ms
+  total: p50=10640.0ms  p95=18146.0ms  p99=18146.0ms  max=18146.0ms
+  bytes: min= 371200  median= 384000  max= 460800
+
+=== concurrency=10 ===
+  pass: 10/10
+  TTFB:  p50=15690.7ms  p95=35200.4ms  p99=35200.4ms  max=35200.4ms
+  total: p50=19753.0ms  p95=39253.2ms  p99=39253.2ms  max=39253.2ms
+  bytes: min= 364800  median= 428800  max= 460800
+
+=== concurrency=15 ===
+  pass: 15/15
+  TTFB:  p50=26306.9ms  p95=50315.2ms  p99=54037.2ms  max=54037.2ms
+  total: p50=29998.9ms  p95=53964.2ms  p99=58376.0ms  max=58376.0ms
+  bytes: min= 352000  median= 422400  max= 467200
+
+=== concurrency=25 ===
+  pass: 25/25
+  TTFB:  p50=48301.1ms  p95=90064.7ms  p99=93850.0ms  max=93850.0ms
+  total: p50=51702.5ms  p95=93738.0ms  p99=97222.0ms  max=97222.0ms
+  bytes: min= 364800  median= 416000  max= 499200
+
+=== concurrency=50 ===
+  pass: 47/50
+  fail: 3
+      3× SocketTimeoutError: Timeout on reading data from socket
+  TTFB:  p50=89095.6ms  p95=170476.7ms  p99=179023.5ms  max=179023.5ms
+  total: p50=96623.2ms  p95=180339.5ms  p99=182701.4ms  max=182701.4ms
+  bytes: min=      0  median= 409600  max= 499200
+
+=== concurrency=100 ===
+  pass: 48/100
+  fail: 52
+     52× SocketTimeoutError: Timeout on reading data from socket
+  TTFB:  p50=88822.5ms  p95=171222.9ms  p99=178079.1ms  max=178079.1ms
+  total: p50=180320.0ms  p95=180865.4ms  p99=181116.4ms  max=181777.2ms
+  bytes: min=      0  median=      0  max= 492800

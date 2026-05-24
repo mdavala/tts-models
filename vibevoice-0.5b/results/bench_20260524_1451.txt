@@ -1,0 +1,187 @@
+Health : healthy  |  Model: microsoft/VibeVoice-Realtime-0.5B
+Voices : de-spk0_man, de-spk1_woman, en-carter_man, en-davis_man, en-emma_woman, en-frank_man, en-grace_woman, en-mike_man, fr-spk0_man, fr-spk1_woman, in-samuel_man, it-spk0_woman, it-spk1_man, jp-spk0_man, jp-spk1_woman, kr-spk0_woman, kr-spk1_man, nl-spk0_man, nl-spk1_woman, pl-spk0_man, pl-spk1_woman, pt-spk0_woman, pt-spk1_man, sp-spk0_woman, sp-spk1_man
+
+====================================================================
+  concurrency=1
+====================================================================
+  Completed : 1/1   Failed: 0
+
+  Throughput:
+    Wall time          : 3.79s
+    Req/s              : 0.26
+    Audio generated/s  : 2.15x realtime
+    Avg audio/response : 8.1s  (381 KB avg)
+
+  E2E synthesis latency (TTFB = full synthesis, non-streaming path):
+    p50= 3789.1ms  p95= 3789.1ms  p99= 3789.1ms  mean= 3789.1ms  max= 3789.1ms
+
+  SLA pass rates:
+    ❌  ≤  500ms :   0.0%
+    ❌  ≤ 1000ms :   0.0%
+    ❌  ≤ 1500ms :   0.0%
+    ❌  ≤ 2000ms :   0.0%
+    ❌  ≤ 3000ms :   0.0%
+    ✅  ≤ 5000ms : 100.0%
+
+  WAV bytes: min=390444  median=390444  max=390444
+
+====================================================================
+  concurrency=5
+====================================================================
+  Completed : 5/5   Failed: 0
+
+  Throughput:
+    Wall time          : 17.76s
+    Req/s              : 0.28
+    Audio generated/s  : 2.27x realtime
+    Avg audio/response : 8.1s  (378 KB avg)
+
+  E2E synthesis latency (TTFB = full synthesis, non-streaming path):
+    p50=10400.6ms  p95=17762.8ms  p99=17762.8ms  mean=10535.1ms  max=17762.8ms
+
+  SLA pass rates:
+    ❌  ≤  500ms :   0.0%
+    ❌  ≤ 1000ms :   0.0%
+    ❌  ≤ 1500ms :   0.0%
+    ❌  ≤ 2000ms :   0.0%
+    ❌  ≤ 3000ms :   0.0%
+    ❌  ≤ 5000ms :  20.0%
+
+  WAV bytes: min=371244  median=390444  max=403244
+
+====================================================================
+  concurrency=10
+====================================================================
+  Completed : 10/10   Failed: 0
+
+  Throughput:
+    Wall time          : 34.71s
+    Req/s              : 0.29
+    Audio generated/s  : 2.28x realtime
+    Avg audio/response : 7.9s  (371 KB avg)
+
+  E2E synthesis latency (TTFB = full synthesis, non-streaming path):
+    p50=17922.1ms  p95=34707.8ms  p99=34707.8ms  mean=19236.1ms  max=34707.8ms
+
+  SLA pass rates:
+    ❌  ≤  500ms :   0.0%
+    ❌  ≤ 1000ms :   0.0%
+    ❌  ≤ 1500ms :   0.0%
+    ❌  ≤ 2000ms :   0.0%
+    ❌  ≤ 3000ms :   0.0%
+    ❌  ≤ 5000ms :  10.0%
+
+  WAV bytes: min=339244  median=384044  max=409644
+
+====================================================================
+  concurrency=15
+====================================================================
+  Completed : 15/15   Failed: 0
+
+  Throughput:
+    Wall time          : 50.09s
+    Req/s              : 0.30
+    Audio generated/s  : 2.33x realtime
+    Avg audio/response : 7.8s  (364 KB avg)
+
+  E2E synthesis latency (TTFB = full synthesis, non-streaming path):
+    p50=27166.8ms  p95=46736.4ms  p99=50093.0ms  mean=26858.2ms  max=50093.0ms
+
+  SLA pass rates:
+    ❌  ≤  500ms :   0.0%
+    ❌  ≤ 1000ms :   0.0%
+    ❌  ≤ 1500ms :   0.0%
+    ❌  ≤ 2000ms :   0.0%
+    ❌  ≤ 3000ms :   0.0%
+    ❌  ≤ 5000ms :   6.7%
+
+  WAV bytes: min=339244  median=371244  max=422444
+
+====================================================================
+  concurrency=25
+====================================================================
+  Completed : 25/25   Failed: 0
+
+  Throughput:
+    Wall time          : 85.12s
+    Req/s              : 0.29
+    Audio generated/s  : 2.30x realtime
+    Avg audio/response : 7.8s  (367 KB avg)
+
+  E2E synthesis latency (TTFB = full synthesis, non-streaming path):
+    p50=44642.5ms  p95=81711.6ms  p99=85116.6ms  mean=44307.6ms  max=85116.6ms
+
+  SLA pass rates:
+    ❌  ≤  500ms :   0.0%
+    ❌  ≤ 1000ms :   0.0%
+    ❌  ≤ 1500ms :   0.0%
+    ❌  ≤ 2000ms :   0.0%
+    ❌  ≤ 3000ms :   0.0%
+    ❌  ≤ 5000ms :   4.0%
+
+  WAV bytes: min=307244  median=377644  max=454444
+
+====================================================================
+  concurrency=50
+====================================================================
+  Completed : 50/50   Failed: 0
+
+  Throughput:
+    Wall time          : 172.19s
+    Req/s              : 0.29
+    Audio generated/s  : 2.28x realtime
+    Avg audio/response : 7.8s  (367 KB avg)
+
+  E2E synthesis latency (TTFB = full synthesis, non-streaming path):
+    p50=87403.1ms  p95=165133.9ms  p99=172178.1ms  mean=88762.8ms  max=172178.1ms
+
+  SLA pass rates:
+    ❌  ≤  500ms :   0.0%
+    ❌  ≤ 1000ms :   0.0%
+    ❌  ≤ 1500ms :   0.0%
+    ❌  ≤ 2000ms :   0.0%
+    ❌  ≤ 3000ms :   0.0%
+    ❌  ≤ 5000ms :   2.0%
+
+  WAV bytes: min=326444  median=374444  max=435244
+
+====================================================================
+  concurrency=100
+====================================================================
+  Completed : 86/100   Failed: 14
+     14x Timeout on reading data from socket
+
+  Throughput:
+    Wall time          : 300.09s
+    Req/s              : 0.29
+    Audio generated/s  : 2.29x realtime
+    Avg audio/response : 8.0s  (374 KB avg)
+
+  E2E synthesis latency (TTFB = full synthesis, non-streaming path):
+    p50=148432.8ms  p95=285458.3ms  p99=296269.3ms  mean=150455.8ms  max=299959.7ms
+
+  SLA pass rates:
+    ❌  ≤  500ms :   0.0%
+    ❌  ≤ 1000ms :   0.0%
+    ❌  ≤ 1500ms :   0.0%
+    ❌  ≤ 2000ms :   0.0%
+    ❌  ≤ 3000ms :   0.0%
+    ❌  ≤ 5000ms :   1.2%
+
+  WAV bytes: min=326444  median=384044  max=441644
+
+====================================================================
+  SWEEP SUMMARY — VibeVoice-Realtime-0.5B (H100)
+====================================================================
+ Concurrency      Pass   Req/s     p50 E2E     p95 E2E   AudioX
+--------------------------------------------------------------------
+           1     1/1      0.26      3789ms      3789ms    2.15x
+           5     5/5      0.28     10401ms     17763ms    2.27x
+          10    10/10     0.29     17922ms     34708ms    2.28x
+          15    15/15     0.30     27167ms     46736ms    2.33x
+          25    25/25     0.29     44643ms     81712ms    2.30x
+          50    50/50     0.29     87403ms    165134ms    2.28x
+         100    86/100    0.29    148433ms    285458ms    2.29x
+====================================================================
+  Note: E2E = full synthesis time (lock serializes requests)
+  RTF at c=1 from smoke test: ~0.49 (2x faster than realtime)

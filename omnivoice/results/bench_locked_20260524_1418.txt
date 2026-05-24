@@ -1,0 +1,129 @@
+Health: {'status': 'healthy', 'model': 'k2-fsa/OmniVoice'}
+
+====================================================================
+  concurrency=1
+====================================================================
+  Completed : 1/1   Failed: 0
+
+  Throughput:
+    Wall time          : 0.79s
+    Req/s              : 1.26
+    Audio generated/s  : 9.73x realtime
+    Avg audio/response : 7.7s
+
+  E2E synthesis latency (= TTFB for non-streaming diffusion):
+    p50=  792.9ms  p95=  792.9ms  p99=  792.9ms  mean=  792.9ms  max=  792.9ms
+
+  SLA pass rates (synthesis time):
+    ❌  ≤  500ms :   0.0%
+    ✅  ≤ 1000ms : 100.0%
+    ✅  ≤ 1500ms : 100.0%
+    ✅  ≤ 2000ms : 100.0%
+    ✅  ≤ 3000ms : 100.0%
+
+  WAV bytes: min=370604  median=370604  max=370604
+
+====================================================================
+  concurrency=5
+====================================================================
+  Completed : 5/5   Failed: 0
+
+  Throughput:
+    Wall time          : 3.72s
+    Req/s              : 1.34
+    Audio generated/s  : 10.39x realtime
+    Avg audio/response : 7.7s
+
+  E2E synthesis latency (= TTFB for non-streaming diffusion):
+    p50= 2235.0ms  p95= 3719.4ms  p99= 3719.4ms  mean= 2236.1ms  max= 3719.4ms
+
+  SLA pass rates (synthesis time):
+    ❌  ≤  500ms :   0.0%
+    ❌  ≤ 1000ms :  20.0%
+    ❌  ≤ 1500ms :  40.0%
+    ❌  ≤ 2000ms :  40.0%
+    ⚠️   ≤ 3000ms :  80.0%
+
+  WAV bytes: min=365804  median=368204  max=381644
+
+====================================================================
+  concurrency=10
+====================================================================
+  Completed : 10/10   Failed: 0
+
+  Throughput:
+    Wall time          : 7.39s
+    Req/s              : 1.35
+    Audio generated/s  : 10.45x realtime
+    Avg audio/response : 7.7s
+
+  E2E synthesis latency (= TTFB for non-streaming diffusion):
+    p50= 3727.8ms  p95= 7394.0ms  p99= 7394.0ms  mean= 4090.3ms  max= 7394.0ms
+
+  SLA pass rates (synthesis time):
+    ❌  ≤  500ms :   0.0%
+    ❌  ≤ 1000ms :  10.0%
+    ❌  ≤ 1500ms :  10.0%
+    ❌  ≤ 2000ms :  20.0%
+    ❌  ≤ 3000ms :  40.0%
+
+  WAV bytes: min=367724  median=370364  max=374444
+
+====================================================================
+  concurrency=25
+====================================================================
+  Completed : 25/25   Failed: 0
+
+  Throughput:
+    Wall time          : 18.52s
+    Req/s              : 1.35
+    Audio generated/s  : 10.39x realtime
+    Avg audio/response : 7.7s
+
+  E2E synthesis latency (= TTFB for non-streaming diffusion):
+    p50= 9709.9ms  p95=17784.1ms  p99=18520.8ms  mean= 9688.3ms  max=18520.8ms
+
+  SLA pass rates (synthesis time):
+    ❌  ≤  500ms :   0.0%
+    ❌  ≤ 1000ms :   4.0%
+    ❌  ≤ 1500ms :   4.0%
+    ❌  ≤ 2000ms :   8.0%
+    ❌  ≤ 3000ms :  12.0%
+
+  WAV bytes: min=361004  median=369644  max=381164
+
+====================================================================
+  concurrency=50
+====================================================================
+  Completed : 50/50   Failed: 0
+
+  Throughput:
+    Wall time          : 36.82s
+    Req/s              : 1.36
+    Audio generated/s  : 10.47x realtime
+    Avg audio/response : 7.7s
+
+  E2E synthesis latency (= TTFB for non-streaming diffusion):
+    p50=18454.6ms  p95=35343.7ms  p99=36822.6ms  mean=18818.3ms  max=36822.6ms
+
+  SLA pass rates (synthesis time):
+    ❌  ≤  500ms :   0.0%
+    ❌  ≤ 1000ms :   2.0%
+    ❌  ≤ 1500ms :   2.0%
+    ❌  ≤ 2000ms :   4.0%
+    ❌  ≤ 3000ms :   6.0%
+
+  WAV bytes: min=360524  median=370124  max=379244
+
+====================================================================
+  SWEEP SUMMARY (OmniVoice — non-streaming)
+====================================================================
+ Concurrency      Pass   Req/s     p50 E2E     p95 E2E   AudioX
+--------------------------------------------------------------------
+           1     1/1      1.26       793ms       793ms    9.73x
+           5     5/5      1.34      2235ms      3719ms   10.39x
+          10    10/10     1.35      3728ms      7394ms   10.45x
+          25    25/25     1.35      9710ms     17784ms   10.39x
+          50    50/50     1.36     18455ms     35344ms   10.47x
+====================================================================
+  NOTE: E2E = full synthesis time. No streaming possible on diffusion models.
